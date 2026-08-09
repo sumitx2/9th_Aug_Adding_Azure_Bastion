@@ -1,3 +1,3 @@
-variable public_ipm{
+variable "public_ipm"{
     
 }

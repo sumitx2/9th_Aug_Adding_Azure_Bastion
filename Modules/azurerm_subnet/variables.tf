@@ -1,3 +1,3 @@
-variable subnetsm{
+variable "subnetsm"{
     
 }
